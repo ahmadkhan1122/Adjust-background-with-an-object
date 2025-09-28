@@ -1,0 +1,5 @@
+{
+  "name": "Adjust background with Ai",
+  "description": "An application that takes an object image and a background image, extracts the object, and realistically places it into the background scene with proper scaling, lighting, and shadows using AI.",
+  "requestFramePermissions": []
+}
